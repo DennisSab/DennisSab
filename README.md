@@ -3,7 +3,7 @@
 
 <p align="center">
   🟢 <b>Open to entry-level / junior roles</b> in Cloud, Backend, DevOps and SRE<br/>
-  📍 Remote, or on-site in Switzerland and Germany
+  📍 Remote, or on-site anywhere in the EU (incl. Switzerland)
 </p>
 
 <p align="center">
